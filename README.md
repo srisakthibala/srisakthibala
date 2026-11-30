@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<!-- HEADER BANNER -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=220&section=header&text=Sri%20Sakthi%20Bala&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=55&descSize=18">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:EF93C4&height=220&section=header&text=Sri%20Sakthi%20Bala&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=55&descSize=18">
@@ -49,12 +48,9 @@ I'm a Full Stack Developer and MCA student passionate about building practical, 
 - 🛠️ Interested in frontend, backend, databases and API development
 - 🤝 Enjoy building real-world applications and solving technical problems
 
-<br>
-
 **Building. Learning. Debugging. Improving.**
 
 </td>
-
 <td width="35%" align="center" valign="middle">
 
 <img src="./assets/profile-photo.jpg" width="280" alt="Sri Sakthi Bala - Full Stack Developer">
@@ -178,10 +174,6 @@ An enterprise retail and business management platform featuring multiple modules
 
 </div>
 
-<!--
-Create .github/workflows/snake.yml to enable the contribution snake.
--->
-
 <details>
 <summary>🐍 GitHub Actions Workflow</summary>
 
@@ -201,7 +193,6 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
       - name: Generate contribution snake
         uses: Platane/snk@v3
@@ -218,8 +209,6 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
 </details>
 
 ---
@@ -236,8 +225,6 @@ jobs:
   <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
 </a>
 
-<!-- Add your verified LinkedIn, Instagram, X, TikTok and YouTube URLs here -->
-
 </div>
 
 ---
@@ -253,3 +240,4 @@ jobs:
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:EF93C4&height=120&section=footer" width="100%" alt="Pink Footer Banner">
+      
